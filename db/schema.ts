@@ -1,0 +1,15 @@
+﻿import {sqliteTable,text,integer,real,index,uniqueIndex,primaryKey} from "drizzle-orm/sqlite-core";
+export const profiles=sqliteTable("profiles",{user:text("user").primaryKey(),data:text("data").notNull()});
+export const meals=sqliteTable("meals",{id:text("id").primaryKey(),user:text("user").notNull(),date:text("date").notNull(),data:text("data").notNull(),photo:integer("photo").notNull().default(0)},t=>[index("meals_user_date").on(t.user,t.date)]);
+export const library=sqliteTable("library",{user:text("user").notNull(),id:text("id").notNull(),kind:text("kind").notNull(),data:text("data").notNull(),shared:integer("shared").notNull().default(0)},t=>[primaryKey({columns:[t.user,t.id]}),index("library_user_kind").on(t.user,t.kind)]);
+export const daily=sqliteTable("daily",{user:text("user").notNull(),date:text("date").notNull(),water:integer("water").notNull().default(0),weight:real("weight"),complete:integer("complete").notNull().default(0)},t=>[primaryKey({columns:[t.user,t.date]})]);
+export const targets=sqliteTable("targets",{user:text("user").primaryKey(),kcal:integer("kcal"),goal:text("goal").notNull(),date:text("date").notNull()});
+export const authAccounts=sqliteTable("auth_accounts",{id:text("id").primaryKey(),salt:text("salt").notNull(),hash:text("hash").notNull(),name:text("name")});
+export const invites=sqliteTable("invites",{hash:text("hash").primaryKey(),expires:integer("expires").notNull()});
+export const authSessions=sqliteTable("auth_sessions",{hash:text("hash").primaryKey(),user:text("user").notNull(),expires:integer("expires").notNull()});
+export const authAttempts=sqliteTable("auth_attempts",{id:integer("id").primaryKey({autoIncrement:true}),at:integer("at").notNull(),key:text("key").notNull().default("")});
+export const apiTokens=sqliteTable("api_tokens",{id:text("id").primaryKey(),user:text("user").notNull(),name:text("name").notNull(),hash:text("hash").notNull(),created:integer("created").notNull(),lastUsed:integer("last_used")},t=>[uniqueIndex("api_tokens_hash").on(t.hash),index("api_tokens_user").on(t.user)]);
+export const writeKeys=sqliteTable("write_keys",{user:text("user").notNull(),key:text("key").notNull(),result:text("result").notNull(),created:integer("created").notNull()},t=>[primaryKey({columns:[t.user,t.key]})]);
+export const uploads=sqliteTable("uploads",{id:text("id").primaryKey(),user:text("user").notNull(),type:text("type").notNull(),created:integer("created").notNull()});
+export const drafts=sqliteTable("drafts",{id:text("id").primaryKey(),user:text("user").notNull(),data:text("data").notNull(),created:integer("created").notNull()});
+export const readings=sqliteTable("readings",{id:text("id").primaryKey(),user:text("user").notNull(),date:text("date").notNull(),time:text("time").notNull(),kind:text("kind").notNull(),value:real("value"),durationH:real("duration_h"),note:text("note").notNull().default(""),created:integer("created").notNull()},t=>[index("readings_user_date").on(t.user,t.date)]);

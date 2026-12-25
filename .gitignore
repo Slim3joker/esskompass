@@ -1,0 +1,29 @@
+# Abhängigkeiten
+/node_modules
+
+# Build-Ergebnisse
+/.next/
+/out/
+/dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Geheimnisse und eigene Konfiguration: nie einchecken
+.env*
+!.env.example
+*.env
+*.pem
+
+# Daten der App: Datenbank, Fotos, Einrichtungscode
+/.local-data/
+/.local-test-data/
+/data/photos/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+setup-code
+
+# Sonstiges
+/coverage
+.DS_Store
+npm-debug.log*

@@ -1,0 +1,15 @@
+services:
+  esskompass:
+    build: .
+    image: esskompass
+    container_name: esskompass
+    restart: unless-stopped
+    ports:
+      - "${ESSKOMPASS_PORT:-3000}:3000"
+    env_file: .env
+    volumes:
+      - esskompass-data:/data
+
+volumes:
+  esskompass-data:
+    name: esskompass-data

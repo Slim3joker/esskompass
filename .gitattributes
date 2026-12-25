@@ -1,0 +1,3 @@
+# Shell-Skripte laufen auf Linux und brechen mit Windows-Zeilenenden.
+* text=auto eol=lf
+*.bat text eol=crlf

@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+# Gehört nach repo.git/hooks/post-receive. Ohne ESSKOMPASS_ROOT gilt der Ordner, in dem repo.git liegt.
+ROOT="${ESSKOMPASS_ROOT:-$(dirname "$(git rev-parse --absolute-git-dir)")}"
+export ESSKOMPASS_ROOT="$ROOT"
+while read -r old new ref; do
+  if [[ "$ref" == refs/heads/main && "$new" != 0000000000000000000000000000000000000000 ]]; then
+    git --git-dir="$ROOT/repo.git" show "$new:deploy/deploy.sh" | bash -s -- "$new"
+  fi
+done

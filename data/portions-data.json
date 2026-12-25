@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "reviewed": "2026-09-13",
+  "note": "Separate approximate portion weights; BLS nutrient values are unchanged. Only explicitly matched food IDs receive suggestions. Weights refer to the edible part. FDA weights rounded, cucumber/cabbage/cauliflower scaled to a whole piece; other app values are explicit rough estimates. Generic prepared fish fingers use the 30 g product example approximately.",
+  "groups": [
+    {
+      "ids": [
+        "G561100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "tomato",
+        "label": "Tomate",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G520100"
+      ],
+      "aliases": "Salatgurke",
+      "portion": {
+        "id": "cucumber",
+        "label": "Gurke",
+        "amount": 300,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G541100",
+        "G542100",
+        "G543100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "pepper",
+        "label": "Paprika",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G620100"
+      ],
+      "aliases": "Karotte",
+      "portion": {
+        "id": "carrot",
+        "label": "Möhre",
+        "amount": 80,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G480100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "onion",
+        "label": "Zwiebel",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G582100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "zucchini",
+        "label": "Zucchini",
+        "amount": 200,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "K701100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "mushroom",
+        "label": "Champignon",
+        "amount": 17,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G691100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "radish",
+        "label": "Radieschen",
+        "amount": 12,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G311100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "cauliflower",
+        "label": "Blumenkohl (Kopf)",
+        "amount": 600,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G342100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "cabbage",
+        "label": "Weißkohl (Kopf)",
+        "amount": 1000,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G220100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "celery",
+        "label": "Selleriestange",
+        "amount": 55,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "G450100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "asparagus",
+        "label": "Spargelstange",
+        "amount": 19,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "K420100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "sweet-potato",
+        "label": "Süßkartoffel",
+        "amount": 130,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "K110100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "potato-raw",
+        "label": "Kartoffel",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "FDA: Portionsgewichte, gerundet",
+        "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables"
+      }
+    },
+    {
+      "ids": [
+        "K110132",
+        "K110143",
+        "K110162",
+        "K110142",
+        "K110182"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "potato-cooked",
+        "label": "Kartoffel",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "E111100"
+      ],
+      "aliases": "Eier rohes Ei",
+      "portion": {
+        "id": "egg-raw",
+        "label": "Ei",
+        "amount": 50,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "E111132",
+        "E107122"
+      ],
+      "aliases": "Ei Eier gekochtes Ei gekochte Eier",
+      "portion": {
+        "id": "egg-boiled",
+        "label": "gekochtes Ei",
+        "amount": 50,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Health Canada: essbares Eigewicht",
+        "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-7-eggs-egg-dishes-nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "ids": [
+        "Y710142",
+        "Y710162",
+        "E111182"
+      ],
+      "aliases": "Spiegeleier gebratenes Ei Eier",
+      "portion": {
+        "id": "egg-fried",
+        "label": "Spiegelei",
+        "amount": 46,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Health Canada: essbares Eigewicht",
+        "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-7-eggs-egg-dishes-nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "ids": [
+        "E111162"
+      ],
+      "aliases": "Eier",
+      "portion": {
+        "id": "egg-baked",
+        "label": "Ei",
+        "amount": 50,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "E112100",
+        "E112132"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "yolk",
+        "label": "Eigelb",
+        "amount": 17,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Health Canada: essbares Eigewicht",
+        "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-7-eggs-egg-dishes-nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "ids": [
+        "E113100",
+        "E113132",
+        "E108122"
+      ],
+      "aliases": "Eiklar",
+      "portion": {
+        "id": "white",
+        "label": "Eiweiß",
+        "amount": 33,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Health Canada: essbares Eigewicht",
+        "sourceUrl": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-7-eggs-egg-dishes-nutrient-value-some-common-foods-2008.html"
+      }
+    },
+    {
+      "ids": [
+        "T930100",
+        "T930182",
+        "T930162",
+        "Y695112"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "fish-finger",
+        "label": "Fischstäbchen",
+        "amount": 30,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "iglo-Beispiel: 450 g / 15 Stück",
+        "sourceUrl": "https://www.iglo.at/iglo-produkte/fisch/fischstaebchen/msc-15-fischstabchen"
+      }
+    },
+    {
+      "ids": [
+        "F110100",
+        "F120100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "apple",
+        "label": "Apfel",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F503100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "banana",
+        "label": "Banane (ohne Schale)",
+        "amount": 120,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F130100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "pear",
+        "label": "Birne",
+        "amount": 160,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F603100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "orange",
+        "label": "Orange (ohne Schale)",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F606100",
+        "F607100",
+        "F608100",
+        "F609100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "mandarin",
+        "label": "Mandarine (ohne Schale)",
+        "amount": 70,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F514100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "kiwi",
+        "label": "Kiwi (ohne Schale)",
+        "amount": 75,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F203100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "peach",
+        "label": "Pfirsich (ohne Stein)",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F202100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "nectarine",
+        "label": "Nektarine (ohne Stein)",
+        "amount": 140,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F201100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "apricot",
+        "label": "Aprikose (ohne Stein)",
+        "amount": 40,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F220100",
+        "F223100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "plum",
+        "label": "Pflaume (ohne Stein)",
+        "amount": 40,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F301100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "strawberry",
+        "label": "Erdbeere",
+        "amount": 15,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F211100",
+        "F212100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "cherry",
+        "label": "Kirsche (ohne Stein)",
+        "amount": 5,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F310100",
+        "F311100",
+        "F312100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "grape",
+        "label": "Weintraube",
+        "amount": 5,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F302100",
+        "F303100",
+        "F304100",
+        "F321100",
+        "F322100",
+        "F323100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "berries",
+        "label": "Handvoll",
+        "amount": 50,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F502100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "avocado",
+        "label": "Avocado (Fruchtfleisch)",
+        "amount": 150,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F516100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "mango",
+        "label": "Mango (Fruchtfleisch)",
+        "amount": 250,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F601100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "lemon",
+        "label": "Zitrone (ohne Schale)",
+        "amount": 60,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "F602100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "lime",
+        "label": "Limette (ohne Schale)",
+        "amount": 45,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "G510100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "eggplant",
+        "label": "Aubergine",
+        "amount": 300,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "G490100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "garlic",
+        "label": "Knoblauchzehe",
+        "amount": 3,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "G482100",
+        "G486100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "spring-onion",
+        "label": "Lauchzwiebel",
+        "amount": 20,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "G485100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "shallot",
+        "label": "Schalotte",
+        "amount": 30,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "G331100"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "kohlrabi",
+        "label": "Kohlrabi (geschält)",
+        "amount": 200,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "B511000",
+        "B551200",
+        "B526300",
+        "B517700",
+        "B526000",
+        "B511100",
+        "B591000",
+        "B8A2000",
+        "B881200",
+        "B531000",
+        "B516300",
+        "B416000",
+        "B416700",
+        "B491300",
+        "B551000",
+        "B516700",
+        "B416500",
+        "B406000",
+        "B421000",
+        "B516400",
+        "B406700",
+        "B426800",
+        "B491400",
+        "B781300",
+        "B426000",
+        "B526700",
+        "B401000",
+        "B491100",
+        "B561300",
+        "B406800",
+        "B426700",
+        "B491200",
+        "B491000",
+        "B526500",
+        "B551500",
+        "B551300",
+        "B551600",
+        "B551400",
+        "B521100",
+        "B516500",
+        "B516000",
+        "B426500",
+        "B561100",
+        "B561400",
+        "B406500",
+        "B416800",
+        "B521000",
+        "B551100",
+        "B561200",
+        "B526400",
+        "B411000",
+        "B561000",
+        "B515500",
+        "B551700",
+        "B511200",
+        "B521200",
+        "B551800"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "roll",
+        "label": "Brötchen",
+        "amount": 60,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "B6A5200",
+        "B6A2100",
+        "B6A4000",
+        "B6A2300",
+        "B6A3200",
+        "B6A1500",
+        "B6A1200",
+        "B6A2800",
+        "B6A5100",
+        "B6A6000",
+        "B6A2500",
+        "B6A1300",
+        "B6A1400",
+        "B6A5000",
+        "B6A3000",
+        "B6A2600",
+        "B6A4100",
+        "B6A1000",
+        "B6A3100",
+        "B6A2900",
+        "B6A2400",
+        "B6A2700",
+        "B6A2000",
+        "B6A1600",
+        "B6A1100",
+        "B6A2200"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "crispbread",
+        "label": "Scheibe Knäckebrot",
+        "amount": 12,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "B314000",
+        "B314100",
+        "B8A8000",
+        "B314200",
+        "B111200",
+        "B314072",
+        "B254000",
+        "B314172",
+        "B254072",
+        "B314272",
+        "B8A8072",
+        "B111272"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "toast",
+        "label": "Scheibe Toast",
+        "amount": 25,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "B8A1000",
+        "B781400",
+        "B781200",
+        "B781500",
+        "B781600"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "baguette",
+        "label": "Scheibe Baguette",
+        "amount": 25,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "B121000",
+        "B271000",
+        "B311000",
+        "B122000",
+        "B107900",
+        "B8A7000",
+        "B106000",
+        "B277700",
+        "B881100",
+        "B111400",
+        "B226800",
+        "B257700",
+        "B106500",
+        "B710700",
+        "B111600",
+        "B8A9000",
+        "B275700",
+        "B259000",
+        "B111700",
+        "B8A6000",
+        "B226500",
+        "B226700",
+        "B111500",
+        "B226000",
+        "B710500",
+        "B276700",
+        "B277300",
+        "B276500",
+        "B8A4000",
+        "B107300",
+        "B121200",
+        "B717000",
+        "B121300",
+        "B121600",
+        "B227300",
+        "B256000",
+        "B276000",
+        "B291000",
+        "B106700",
+        "B710800",
+        "B255700",
+        "B121500",
+        "B8A3000",
+        "B256500",
+        "B101000",
+        "B111300",
+        "B121100",
+        "B309000",
+        "B251000",
+        "B221000",
+        "B276800",
+        "B231000",
+        "B111800",
+        "B710600",
+        "B106800",
+        "B111000",
+        "B121400",
+        "B710900",
+        "B256700",
+        "B8A5000",
+        "B227700",
+        "B257300",
+        "B131000",
+        "B719000",
+        "B718000",
+        "B275500",
+        "B255500"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "bread",
+        "label": "Scheibe Brot",
+        "amount": 50,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "D771600"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "croissant",
+        "label": "Croissant",
+        "amount": 60,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "Y036122",
+        "Y036410",
+        "Y036610",
+        "Y396512",
+        "Y240222"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "frikadelle",
+        "label": "Frikadelle",
+        "amount": 100,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "W211200",
+        "W211300",
+        "W211332"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "wiener",
+        "label": "Würstchen",
+        "amount": 60,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "W222100",
+        "W222172",
+        "W222182",
+        "W222700",
+        "W222772",
+        "W222782"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "bratwurst",
+        "label": "Bratwurst",
+        "amount": 100,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "X677042",
+        "X673612",
+        "X673042"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "potato-dumpling",
+        "label": "Kartoffelkloß",
+        "amount": 100,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "E606032",
+        "E606022",
+        "E606232",
+        "X980112"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "bread-dumpling",
+        "label": "Semmelknödel",
+        "amount": 100,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    },
+    {
+      "ids": [
+        "Y891062"
+      ],
+      "aliases": "",
+      "portion": {
+        "id": "pancake",
+        "label": "Pfannkuchen",
+        "amount": 80,
+        "basis": "100g",
+        "estimated": true,
+        "sourceName": "Esskompass: grober Alltags-Schätzwert",
+        "sourceUrl": ""
+      }
+    }
+  ]
+}

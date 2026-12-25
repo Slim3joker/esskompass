@@ -1,0 +1,102 @@
+Esskompass
+Copyright (c) 2026 Hakan AI
+
+Der eigene Programmcode steht unter der MIT-Lizenz (Datei LICENSE).
+Die folgenden Daten, Schriften und Bausteine stammen von Dritten. Sie behalten
+ihre eigenen Bedingungen und fallen NICHT unter die MIT-Lizenz dieses Projekts.
+
+
+1. Bundeslebensmittelschlüssel (BLS) 4.0
+----------------------------------------
+Dateien: data/foods-data.ts, data/bls-metadata.json,
+         public/sources/bls-4.0-metadata.json,
+         public/sources/bls-4.0-provenance.json
+
+Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 -
+Deutsche Nährstoffdatenbank. Karlsruhe.
+DOI: 10.25826/Data20251217-134202-0
+Quelle: https://blsdb.de/download (abgerufen am 12.09.2026)
+Lizenz: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Änderungen gegenüber dem Original: zwölf Nährstoffspalten ausgewählt,
+deutsche und englische Bezeichnungen sowie BLS-Kennungen beibehalten,
+Kategorien nach dem ersten Buchstaben des BLS-Codes zugeordnet
+(https://blsdb.de/category), Zahlen als JSON gespeichert, nicht numerische
+Angaben als null (Originalmarker im Feld nutrientStatus), Herkunftsangaben zu
+den Nährstoffen getrennt abgelegt. Es wurden keine Nährwerte geschätzt.
+
+
+2. USDA and ODS-NIH Database for the Purine Content of Foods, Version 2.0
+-------------------------------------------------------------------------
+Dateien: data/purines-data.ts, public/sources/usda-purines-2.0.json
+
+USDA Agricultural Research Service und Office of Dietary Supplements,
+National Institutes of Health (ODS-NIH), Release 2.0 (2025). Die zugrunde
+liegenden Studien sind je Datensatz angegeben.
+Quelle: https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/purine-content-of-foods/
+Datei: https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Purine/PURINEDATABASEANDDATASOURCES2025.xlsx
+Dokumentation: https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Purine/PURINEDATABASEDOCUMENTATION2025.pdf
+
+Werk von USDA ARS und NIH ODS. Auf der Quellseite steht keine ausdrückliche
+Lizenzangabe. Übernommen sind 462 Lebensmittel und 15 Getränke, die Tabellen zu
+Nahrungsergänzungsmitteln sind ausgeschlossen.
+
+
+3. Portions- und Stückgewichte
+------------------------------
+Datei: data/portions-data.json (erzeugt mit scripts/build-portions.mjs)
+
+Die Datei nennt je Gewicht die Quelle. Von 57 Gruppen sind:
+- 38 eigene grobe Schätzwerte dieses Projekts
+- 14 gerundete Portionsgewichte der U.S. Food and Drug Administration (FDA)
+  https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/nutrition-information-raw-vegetables
+- 4 essbare Eigewichte nach Health Canada
+  https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/nutrient-data/table-7-eggs-egg-dishes-nutrient-value-some-common-foods-2008.html
+- 1 Rechenbeispiel aus einer Produktangabe von iglo (450 g / 15 Stück)
+  https://www.iglo.at/iglo-produkte/fisch/fischstaebchen/msc-15-fischstabchen
+
+Alle Gewichte sind Schätzungen. Für die Werte der genannten Stellen gelten
+deren Bedingungen.
+
+
+4. Open Food Facts (nur zur Laufzeit)
+-------------------------------------
+Im Repository liegen keine Daten von Open Food Facts. Bei einer Barcode-Suche
+fragt der Server https://world.openfoodfacts.org ab.
+Datenbank: Open Database License (ODbL), Inhalte: Database Contents License
+(DbCL). https://world.openfoodfacts.org/terms-of-use
+
+
+5. Schrift Manrope
+------------------
+Die Schrift liegt nicht im Repository. next/font lädt sie beim Bauen von Google
+Fonts, die fertige App liefert sie selbst aus.
+Manrope, Mikhail Sharanda und Mitwirkende, SIL Open Font License 1.1.
+https://fonts.google.com/specimen/Manrope
+
+
+6. shadcn/ui
+------------
+Dateien: components/ui/, hooks/use-mobile.ts, lib/utils.ts,
+         vendor/shadcn-tailwind-4.13.0.css
+
+Copyright (c) 2023 shadcn, MIT-Lizenz.
+Lizenztext: vendor/shadcn-tailwind-4.13.0.LICENSE.md
+
+
+7. Pakete aus npm
+-----------------
+Die Abhängigkeiten werden nicht mitgeliefert, sondern bei der Installation
+geladen. Jedes Paket bringt seine Lizenz mit, überwiegend MIT, ISC, Apache-2.0
+oder BSD. Ausnahmen unter den Laufzeit-Abhängigkeiten:
+- die optionalen Binärpakete @img/sharp-libvips-* und @img/sharp-* (über next)
+  enthalten libvips unter LGPL-3.0-or-later
+- caniuse-lite steht unter CC BY 4.0
+Wer ein fertig gebautes Docker-Image weitergibt, muss diese Bedingungen
+ebenfalls einhalten.
+
+
+8. Testbild
+-----------
+public/bowl.jpg ist ein mit ffmpeg (Filter testsrc2) selbst erzeugtes Testmuster
+für die automatischen Prüfungen.
