@@ -10,7 +10,7 @@ export function startupReport(env:Record<string,string|undefined>=process.env){
  const lines:string[]=[],ai=aiStatus(env),whisper=whisperConfig(env);
  const extra=envValue(env.APP_ORIGINS)?allowedOrigins(env):[];
  lines.push("Erlaubte Adressen: localhost"+(extra.length?", "+extra.join(", "):". Weitere, zum Beispiel für das Handy, stehen in APP_ORIGINS."));
- lines.push(ai.state==="ready"?`KI-Auswertung: ${ai.provider}`:ai.state==="invalid"?UNKNOWN_PROVIDER:`KI-Auswertung: nicht eingerichtet${ai.variable?` (${ai.variable} fehlt)`:""}. Ohne sie geht nur das Eintragen von Hand. Anleitung im README unter „KI-Zugang einrichten“.`);
+ lines.push(ai.state==="ready"?`KI-Auswertung: ${ai.provider}`:ai.state==="invalid"?UNKNOWN_PROVIDER:envValue(env.PHOTO_AI_PROVIDER).toLowerCase()==="aus"?"KI-Auswertung: abgeschaltet (PHOTO_AI_PROVIDER=aus). Sprache, Text und Foto brauchen sie, alles andere geht ohne.":`KI-Auswertung: nicht eingerichtet${ai.variable?` (${ai.variable} fehlt)`:""}. Sprache, Text und Foto brauchen sie, alles andere geht ohne. Anleitung im README unter „KI-Zugang einrichten“.`);
  lines.push(whisper.state==="ready"?`Whisper: ${whisper.url}, Modell ${whisper.model}`:whisper.state==="invalid"?"Whisper: WHISPER_URL ist ungültig. Erwartet wird http://host:port ohne Pfad.":"Whisper: nicht eingerichtet (freiwillig), es gilt die Spracherkennung des Browsers.");
  return lines;
 }

@@ -8,7 +8,7 @@ Zum Kopieren in Claude Code, Codex, Gemini CLI oder einen anderen Agenten, der a
 
 ```text
 Richte mir die App https://github.com/Slim3joker/esskompass auf diesem Rechner ein.
-Lade das Projekt herunter, lies zuerst AGENTS.md und halte dich daran.
+Lade das Projekt in meinen Benutzerordner herunter, lies zuerst AGENTS.md und halte dich daran.
 Führ alles selbst aus und frag mich nur, wenn du eine Entscheidung brauchst, etwas installieren musst
 oder etwas Geld kosten könnte. Das Konto lege ich selbst an.
 Prüf am Ende, ob die App läuft, und sag mir in einfachen Worten: in welchem Ordner sie liegt,

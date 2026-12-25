@@ -53,6 +53,7 @@ delete process.env.APP_ORIGINS;
 
 // Startmeldung nennt, was fehlt, aber nie einen Schlüssel
 assert.match(startupReport({}).join('\n'),/KI-Auswertung: nicht eingerichtet/);
+assert.match(startupReport({PHOTO_AI_PROVIDER:'aus',OPENAI_API_KEY:'sk-geheim'}).join('\n'),/KI-Auswertung: abgeschaltet/);
 const ready=startupReport({OPENAI_API_KEY:'sk-geheim',WHISPER_URL:'http://whisper:8000/v1'}).join('\n');
 assert.match(ready,/KI-Auswertung: OpenAI/);assert.match(ready,/Whisper: http:\/\/whisper:8000,/);assert.ok(!ready.includes('sk-geheim'));
 try{rmSync(process.env.APP_DATA_DIR,{recursive:true,force:true});}catch{}

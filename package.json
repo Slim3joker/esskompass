@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "next dev --port 5174",
     "build": "next build --webpack",
-    "start": "next start",
+    "start": "node server/start.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate"
   },

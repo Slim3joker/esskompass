@@ -265,8 +265,8 @@ npm start
 Dann http://localhost:3000/login öffnen. Der Einrichtungscode steht in `.local-data/setup-code`, den genauen Pfad nennt die App beim Start. Datenbank und Fotos liegen ebenfalls in `.local-data/`. Nach einer Änderung an der `.env` die App beenden und `npm start` neu ausführen.
 
 - **Das Fenster muss offen bleiben.** Schließt du es, ist die App aus, deine Daten bleiben. Nach einem Neustart des Rechners startest du sie im Projektordner wieder mit `npm start`, unter Windows reicht ein Doppelklick auf `start.bat`.
-- **Port 3000 schon belegt?** `npx next start --port 3001` statt `npm start`.
-- **Heimnetz:** So gestartet hört die App auf allen Netzwerkadressen des Rechners. Andere Geräte im selben Netz erreichen dann die Anmeldeseite, wenn die Firewall es zulässt. Soll sie nur auf diesem Rechner antworten: `npx next start --hostname 127.0.0.1`.
+- **Port 3000 schon belegt?** Schreib `ESSKOMPASS_PORT=3001` in die `.env`. Das gilt für `npm start` und `start.bat`, die App liegt dann unter http://localhost:3001.
+- **Heimnetz:** So gestartet hört die App auf allen Netzwerkadressen des Rechners. Andere Geräte im selben Netz erreichen dann die Anmeldeseite, wenn die Firewall es zulässt. Soll sie nur auf diesem Rechner antworten: `npm start -- --hostname 127.0.0.1`.
 - `npm ci` und `npm run build` dauern zusammen einige Minuten. Warnungen zu veralteten Paketen (`deprecated`, `DEP0205`) sind dabei normal.
 
 ## Sichern und aktualisieren
@@ -300,7 +300,7 @@ docker run --rm --user 0 -v esskompass-data:/data esskompass chown -R 10001:1000
 docker start esskompass
 ```
 
-**Ohne Docker:** App beenden und den Ordner `.local-data/` kopieren. Zum Aktualisieren danach `git pull`, `npm ci`, `npm run build` und neu starten. Zum Zurückspielen bei beendeter App `.local-data/` umbenennen und die Kopie unter diesem Namen einsetzen.
+**Ohne Docker:** App beenden und den ganzen Ordner `.local-data/` kopieren, auch die Dateien mit `-wal` und `-shm` am Ende. Zum Aktualisieren danach `git pull`, `npm ci`, `npm run build` und neu starten. Zum Zurückspielen bei beendeter App `.local-data/` umbenennen und die Kopie unter diesem Namen einsetzen.
 
 ## Von einer KI einrichten lassen
 
@@ -308,7 +308,7 @@ Der einfachste Weg, wenn du mit Docker und Terminal nichts am Hut hast: Gib dies
 
 ```text
 Richte mir die App https://github.com/Slim3joker/esskompass auf diesem Rechner ein.
-Lade das Projekt herunter, lies zuerst AGENTS.md und halte dich daran.
+Lade das Projekt in meinen Benutzerordner herunter, lies zuerst AGENTS.md und halte dich daran.
 Führ alles selbst aus und frag mich nur, wenn du eine Entscheidung brauchst, etwas installieren musst
 oder etwas Geld kosten könnte. Das Konto lege ich selbst an.
 Prüf am Ende, ob die App läuft, und sag mir in einfachen Worten: in welchem Ordner sie liegt,
@@ -426,7 +426,7 @@ Vorlage: [.env.example](.env.example). Alles ist optional.
 | Variable | Vorgabe | Bedeutung |
 |---|---|---|
 | `APP_ORIGINS` | leer | weitere erlaubte Browser-Adressen, durch Komma getrennt. `localhost` und `127.0.0.1` gehen immer |
-| `ESSKOMPASS_PORT` | `3000` | Port auf deinem Rechner, nur für `docker compose` (und das Deploy-Skript, dort Vorgabe 8410) |
+| `ESSKOMPASS_PORT` | `3000` | Port auf deinem Rechner, für `docker compose`, `npm start` und `start.bat` (beim Deploy-Skript Vorgabe 8410) |
 | `APP_DATA_DIR` | `.local-data` (Image: `/data`) | Datenbank, Fotos, Einrichtungscode |
 | `APP_MIGRATIONS_DIR` | `drizzle` (Image: `/app/drizzle`) | SQL-Migrationen |
 | `PHOTO_AI_PROVIDER` | siehe unten | KI für **Texte und Fotos**: `deepseek`, `openai`, `opencode` oder `aus` |
@@ -438,7 +438,7 @@ Vorlage: [.env.example](.env.example). Alles ist optional.
 | `OPENAI_VISION_MODEL` | `gpt-6-luna` | Modell bei OpenAI |
 | `WHISPER_URL` | leer | eigener Whisper-Server mit OpenAI-kompatibler Schnittstelle, `http(s)://host:port`, ein `/v1` am Ende darf stehen |
 | `WHISPER_MODEL` | `deepdml/faster-whisper-large-v3-turbo-ct2` | Modellname für Whisper |
-| `PORT`, `HOSTNAME` | Image: `3000`, `0.0.0.0` | Port und Adresse im Container. Ohne Docker zählt `PORT` nur als Umgebungsvariable, nicht aus der `.env` |
+| `PORT`, `HOSTNAME` | Image: `3000`, `0.0.0.0` | Port und Adresse im Container. Ohne Docker nimm `ESSKOMPASS_PORT` |
 
 Ohne `PHOTO_AI_PROVIDER` entscheidet der erste vorhandene Schlüssel in dieser Reihenfolge: DeepSeek, OpenCode Zen, sonst OpenAI. Es gibt keinen automatischen Wechsel bei Fehlern. Modellnamen ändern sich bei den Anbietern, prüfe die Vorgaben.
 
